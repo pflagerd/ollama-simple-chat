@@ -23,3 +23,15 @@ The log of every exchange between Daniel and Claude about this repository.
 261231004258Z Daniel: Yes, push them
 
 261231004258Z Claude (dell7750 Claude Code Desktop): Kept the working copy in the llms-ai-and-machine-learning desktop. Committed CLAUDE.md and this file and pushed them to GitHub as the repository's first commit. Nothing installed.
+
+261231004634Z Daniel: I already switched it.  Check my work.
+
+261231004634Z Claude (dell7750 Claude Code Desktop): The clone's remote is correctly switched to SSH: fetch and a dry-run push both work without a password. One thing left: the desktop's .gitrepos still lists the HTTPS address, so a fresh clone made from it would be HTTPS again. Changed nothing but this log.
+
+261231004657Z Daniel: Yes, update it
+
+261231004657Z Claude (dell7750 Claude Code Desktop): Changed this repository's address in the desktop's .gitrepos from HTTPS to SSH, matching the clone's remote. Not committed, in either repository.
+
+261231004734Z Daniel: Yes, push both
+
+261231004734Z Claude (dell7750 Claude Code Desktop): Committed and pushed this file here, and the .gitrepos change in the llms-ai-and-machine-learning desktop repository. Left that repository's untracked item alone. Nothing installed.
